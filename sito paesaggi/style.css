@@ -1,0 +1,82 @@
+/* Reset margini e padding */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .main-section {
+      padding: 20px;
+    }
+
+    .image-container {
+      height: 500px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 8px;
+    }
+
+    h1, h3 {
+      font-family: 'Prata', serif;
+      margin-bottom: 0;
+    }
+
+    h1 {
+      font-size: 64px;
+      font-weight: 400;
+    }
+
+    h3 {
+      font-size: 24px;
+      font-weight: 400;
+      margin-top: 0;
+    }
+
+    p.author {
+      margin-top: 10px;
+    }
+
+    p.author a {
+      font-weight: 600;
+      font-style: italic;
+      text-decoration: none;
+    }
+
+    h6.related {
+      padding: 22px;
+      margin-top: 56px;
+      margin-bottom: 0;
+      color: white;
+      border-radius: 6px;
+      /* Esempio di gradiente, cambialo in base ai colori della foto */
+      background: linear-gradient(90deg, #ffa75f, #FEB47B);
+    }
+
+    ul.related-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul.related-list li {
+      border-bottom: 1px solid #dfdfdf;
+    }
+
+    ul.related-list li a {
+      display: block;
+      padding: 6px 0 6px 22px;
+      text-decoration: none;
+      color: #FF7E5F; /* Primo colore gradiente */
+    }
+
+    footer {
+      background-color: black;
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+    }
